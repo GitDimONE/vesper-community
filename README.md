@@ -4,9 +4,9 @@ Vesper helps keep selected apps on an approved Tailscale exit node on macOS.
 It uses macOS packet filter (PF) rules to restrict traffic and checks the
 route and DNS settings before allowing guarded work to proceed.
 
-[Ask a question](https://github.com/GitDimONE/vesper-community/issues/new?template=question.yml) ·
-[Report a bug](https://github.com/GitDimONE/vesper-community/issues/new?template=bug.yml) ·
-[Suggest a feature](https://github.com/GitDimONE/vesper-community/issues/new?template=feature.yml)
+[Ask a question](https://github.com/GitDimONE/vesper-community/issues/new?template=question.md) ·
+[Report a bug](https://github.com/GitDimONE/vesper-community/issues/new?template=bug.md) ·
+[Suggest a feature](https://github.com/GitDimONE/vesper-community/issues/new?template=feature.md)
 
 **If traffic may have escaped protection or Vesper showed an incorrect
 protected state, [report it privately](SECURITY.md).**
