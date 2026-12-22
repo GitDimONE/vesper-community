@@ -1,0 +1,22 @@
+name: Suggest a feature
+description: Propose an improvement to Vesper.
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **This issue is public.** Omit screenshots, logs, network reports, addresses, identifiers and keys.
+        [Report possible leaks or incorrect protection status privately](https://github.com/GitDimONE/vesper-community/security/advisories/new).
+  - type: textarea
+    id: problem
+    attributes:
+      label: What gets in your way?
+      description: Give an example of a task you want to complete.
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: What would help?
+      description: Describe the outcome you want.
+    validations:
+      required: true

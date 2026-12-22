@@ -1,0 +1,22 @@
+name: Ask a question
+description: Get help with setup or behavior.
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **This issue is public.** Omit screenshots, logs, network reports, addresses, identifiers and keys.
+        [Report possible leaks or incorrect protection status privately](https://github.com/GitDimONE/vesper-community/security/advisories/new).
+  - type: textarea
+    id: goal
+    attributes:
+      label: What are you trying to do?
+      description: Describe your goal in general terms.
+    validations:
+      required: true
+  - type: textarea
+    id: question
+    attributes:
+      label: Where do you need help?
+      description: Mention any steps you already tried.
+    validations:
+      required: true
